@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ── CHARSET & VIEWPORT ── -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- ── IDIOMA & REGIÃO ── -->
+  <!-- idioma já definido no <html lang> no topo -->
+  <!-- Indica ao Google que esta é a versão canônica em pt-BR -->
+  <link rel="canonical" href="https://feliphequeiroz.com/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://feliphequeiroz.com/" />
+  <link rel="alternate" hreflang="pt"    href="https://feliphequeiroz.com/?lang=pt" />
+  <link rel="alternate" hreflang="x-default" href="https://feliphequeiroz.com/" />
+
+  <!-- ── SEO BÁSICO ── -->
+  <title>É hora de aplicar o poder da IA conversacional no seu WhatsApp</title>
+  <meta name="description" content="Baixe grátis o ebook e descubra como transformar a inteligência artificial na sua maior aliada conversacional no WhatsApp. Preencha o formulário e receba agora." />
+  <meta name="keywords" content="whatsapp ia, inteligência artificial whatsapp, automação whatsapp, chatbot whatsapp, whatsapp business, ebook whatsapp" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="feliphequeiroz" />
+
+  <!-- ── FAVICON ── -->
+  <link rel="icon"             type="image/png" href="favicon-whatsapp-feliphe.png" />
+  <link rel="shortcut icon"    type="image/png" href="favicon-whatsapp-feliphe.png" />
+  <link rel="apple-touch-icon"                  href="favicon-whatsapp-feliphe.png" />
+
+  <!-- ── PWA / MOBILE ── -->
+  <meta name="mobile-web-app-capable"       content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title"   content="IA no WhatsApp" />
+  <meta name="theme-color"                  content="#0a0a0a" />
+
+  <!-- ── OPEN GRAPH (Facebook, Instagram, WhatsApp, LinkedIn) ── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://feliphequeiroz.com/" />
+  <meta property="og:site_name"   content="IA no WhatsApp" />
+  <meta property="og:locale"      content="pt_BR" />
+  <meta property="og:title"       content="É hora de aplicar o poder da IA conversacional no seu WhatsApp" />
+  <meta property="og:description" content="Baixe grátis o ebook e descubra como transformar a IA na sua maior aliada conversacional. Preencha o formulário e receba agora." />
+  <meta property="og:image"       content="https://feliphequeiroz.com/preview-og.jpg" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"    content="Ebook IA Conversacional no WhatsApp" />
+
+  <!-- ── TWITTER CARD ── -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="É hora de aplicar o poder da IA conversacional no seu WhatsApp" />
+  <meta name="twitter:description" content="Baixe grátis o ebook e descubra como transformar a IA na sua maior aliada conversacional." />
+  <meta name="twitter:image"       content="https://feliphequeiroz.com/preview-og.jpg" />
+
+  <!-- ── FONTS ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@400;500;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- ── ESTILOS ── -->
+  <!-- O CSS está inline abaixo; se houver style.css, pode adicionar um link -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #00e52b;
+      --black: #0a0a0a;
+      --dark: #161616;
+      --card: #f5f5f0;
+      --text: #ffffff;
+      --muted: rgba(255,255,255,0.55);
+    }
+
+    html, body {
+      height: 100%;
+      background: var(--black) url("whatsapp-no-automatico-ebook-feliphequeiroz-bg.jpg") center/cover no-repeat;
+      color: var(--text);
+      font-family: 'Roboto', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ── LAYOUT ── */
+    .page {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      position: relative;
+    }
+
+    /* dark-grey center column (grid reference) */
+    .page::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      left: 27%;
+      right: 27%;
+      z-index: 0;
+    }
+
+    /* ── LEFT ── */
+    .left {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 64px 56px 64px 80px;
+      max-width: 560px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 48px;
+      animation: fadeUp .6s ease both;
+    }
+    .logo img { width: 100px; height:24px ; object-fit: contain; animation: floatLogo 4s ease-in-out infinite; }
+    .logo-text {
+      font-family: 'Hubot Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--green);
+      letter-spacing: -.01em;
+    }
+
+    .tag {
+      font-size: .72rem;
+      font-weight: 500;
+      letter-spacing: .18em;
+      color: var(--green);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      animation: fadeUp .6s ease both;
+      animation-delay: 3s;
+    }
+
+    h1 {
+      font-family: 'Hubot Sans', sans-serif;
+      font-size: clamp(2.2rem, 3.5vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -.03em;
+      margin-bottom: 28px;
+      animation: fadeUp .6s ease both;
+      animation-delay: 3s;
+    }
+    h1 .accent { color: var(--green); }
+
+    .body-text {
+      font-size: .95rem;
+      line-height: 1.7;
+      color: var(--muted);
+      max-width: 340px;
+      animation: fadeUp .6s ease both;
+      animation-delay: 5s;
+    }
+
+    /* ── RIGHT ── */
+    .right {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 64px 80px 64px 56px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 40px 36px;
+      width: 100%;
+      max-width: 420px;
+      animation: fadeUp .6s ease both;
+      animation-delay: 7s;
+      box-shadow: 0 32px 80px rgba(0,0,0,.5);
+    }
+
+    .card h2 {
+      font-family: 'Hubot Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 6px;
+    }
+    .card p {
+      font-size: .82rem;
+      color: #666;
+      margin-bottom: 28px;
+      line-height: 1.5;
+    }
+
+    .phone-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    #whatsapp {
+      flex: 1;
+      min-width: 0;
+    }
+    .field {
+      margin-bottom: 16px;
+    }
+    .field label {
+      display: block;
+      font-size: .74rem;
+      font-weight: 500;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 6px;
+    }
+    .country-selector {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1.5px solid #ddd;
+      background: #fff;
+      color: #111;
+      font-family: 'Roboto', sans-serif;
+      cursor: pointer;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .country-selector:hover {
+      border-color: var(--green);
+      box-shadow: 0 0 0 2px rgba(0,229,43,.25);
+    }
+    .country-selector img {
+      width: 24px;
+      height: 24px;
+      display: block;
+      border-radius: 50%;
+    }
+    .country-selector .dial {
+      font-weight: 600;
+      letter-spacing: .02em;
+    }
+    .field input {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid #ddd;
+      border-radius: 10px;
+      font-family: 'Roboto', sans-serif;
+      font-size: .92rem;
+      color: #111;
+      background: #fff;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .field input.invalid {
+      border-color: #ff8c00;
+      box-shadow: 0 0 0 3px rgba(255,140,0,.2);
+    }
+    .field input:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(0,229,43,.12);
+    }
+
+    .cta {
+      display: block;
+      width: 100%;
+      margin-top: 24px;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: var(--green);
+      color: #000;
+      font-family: 'Hubot Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -.01em;
+      cursor: pointer;
+      transition: transform .15s, box-shadow .15s, background .15s;
+      animation: heartbeat 3s ease-in-out infinite;
+    }
+    .cta:hover {
+      background: #00ff31;
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 8px 24px rgba(0,229,43,.35);
+    }
+    .cta:active {
+      transform: translateY(0);
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      10% { transform: scale(1.08); }
+      30% { transform: scale(1); }
+      40% { transform: scale(1.05); }
+      70% { transform: scale(1); }
+      100% { transform: scale(1); }
+    }
+    @keyframes floatLogo {
+      0% { transform: translateY(0); }
+      25% { transform: translateY(-8px); }
+      50% { transform: translateY(-10px); }
+      75% { transform: translateY(6px); }
+      100% { transform: translateY(0); }
+    }
+    .terms {
+      text-align: center;
+      font-size: .76rem;
+      color: var(--muted);
+      margin-top: 20px;
+      animation: fadeUp .6s ease both;
+      animation-delay: 10s;
+    }
+    .terms a {
+      color: var(--green);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color .2s;
+    }
+    .terms a:hover { border-color: var(--green); }
+    .toast {
+      position: fixed;
+      right: 24px;
+      top: 24px;
+      background: rgba(10,10,10,.95);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1px solid #ff8c00;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 12px 32px rgba(0,0,0,.45);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-10px);
+      transition: opacity .25s, transform .25s;
+    }
+    .toast.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .toast-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #ff8c00;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #111;
+    }
+    .country-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+      padding: 24px;
+    }
+    .country-modal.active {
+      display: flex;
+    }
+    .country-modal__content {
+      width: min(420px, 100%);
+      border-radius: 20px;
+      background: #fff;
+      padding: 24px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+    .country-modal__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+    .country-modal__header h3 {
+      font-family: 'Hubot Sans', sans-serif;
+      margin: 0;
+      font-size: 1rem;
+    }
+    .country-modal__close {
+      background: none;
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    .country-modal__search {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      font-size: .95rem;
+      margin-bottom: 12px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .country-modal__search:focus {
+      border-color: var(--green);
+    }
+    .country-modal__list {
+      max-height: 280px;
+      overflow-y: auto;
+      border-top: 1px solid #eee;
+      padding-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .country-modal__item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background .2s;
+    }
+    .country-modal__item:hover {
+      background: #f6f6f6;
+    }
+    .country-modal__item img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+    }
+    .country-modal__item .country-name {
+      flex: 1;
+      font-size: .95rem;
+      color: #111;
+    }
+    .country-modal__item .country-dial {
+      font-weight: 600;
+      color: #555;
+    }
+
+    /* ── SUCCESS ── */
+    .success {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      height: 100%;
+      gap: 14px;
+      padding: 20px;
+    }
+    .success-icon {
+      width: 56px; height: 56px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .success-icon svg { width: 28px; height: 28px; }
+    .success h3 { font-family: 'Hubot Sans', sans-serif; font-size: 1.2rem; color: #111; }
+    .success p { font-size: .85rem; color: #666; max-width: 240px; }
+    .success-back {
+      margin-top: 12px;
+      padding: 8px 18px;
+      border-radius: 16px;
+      border: 1px solid rgba(0,0,0,.15);
+      background: rgba(255,255,255,.9);
+      color: #111;
+      font-family: 'Hubot Sans', sans-serif;
+      font-size: .85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: transform .15s, box-shadow .15s;
+    }
+    .success-back:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0,0,0,.2);
+    }
+    .success-back__icon {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 860px) {
+      .page { grid-template-columns: 1fr; }
+      .page::before { display: none; }
+      .left {
+        padding: 60px 28px 0;
+        max-width: 100%;
+        justify-content: flex-start;
+      }
+      .right {
+        padding: 32px 28px 60px;
+        align-items: center;
+        justify-content: flex-start;
+      }
+      .card { max-width: 100%; }
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 2rem; }
+      .left { padding: 48px 20px 0; }
+      .right { padding: 28px 20px 48px; }
+      .card { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- LEFT -->
+  <section class="left">
+    <div class="logo">
+      <img src="whatsapp-logo-feliphequeiroz.png" alt="Logo do WhatsApp" />
+    </div>
+
+    <p class="tag">Ebook</p>
+
+    <h1>
+      É hora de <span class="accent">aplicar</span> o <span class="accent">poder da IA</span> conversacional no seu WhatsApp.
+    </h1>
+
+    <p class="body-text">
+      Preencha o formulário e baixe nosso ebook gratuito para transformar a inteligência artificial na sua maior aliada conversacional e crescer.
+    </p>
+  </section>
+
+  <!-- RIGHT -->
+  <section class="right">
+    <div class="card" id="formCard">
+      <h2>Baixe grátis seu ebook!</h2>
+      <p>Quais as suas informações de contato?</p>
+
+      <form id="leadForm" novalidate>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" placeholder="Seu nome completo" required />
+        </div>
+        <div class="field">
+          <label for="whatsapp">WhatsApp</label>
+          <div class="phone-wrapper">
+            <button type="button" class="country-selector" id="countrySelector">
+              <img src="https://flagcdn.com/w40/br.png" alt="Brasil" id="selectorFlag" />
+              <span class="dial" id="selectorDial">+55</span>
+            </button>
+            <input type="tel" id="whatsapp" placeholder="(11) 91234-5678" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" required />
+        </div>
+        <button type="submit" class="cta">Quero meu ebook gratuito →</button>
+      </form>
+
+      <div class="success" id="successMsg">
+      <div class="success-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </div>
+      <h3>Ebook enviado!</h3>
+      <p>Verifique seu e-mail. Bom aprendizado!</p>
+      <button type="button" class="success-back" id="successBack">
+        <span class="success-back__icon">←</span>
+        Voltar
+      </button>
+    </div>
+    </div>
+
+    <p class="terms">
+      Ao enviar minhas respostas, concordo com os<br>
+      <a href="#">Termos e Políticas da Plataforma</a>
+    </p>
+  </section>
+
+</div>
+<div class="toast" id="toast">
+  <span class="toast-icon">!</span>
+  <span class="toast-text">Preencha este campo</span>
+</div>
+
+<div class="country-modal" id="countryModal">
+  <div class="country-modal__content">
+    <div class="country-modal__header">
+      <h3>Escolha seu país</h3>
+      <button class="country-modal__close" type="button" aria-label="Fechar">×</button>
+    </div>
+    <input class="country-modal__search" id="countrySearch" placeholder="Buscar país ou DDI" />
+    <div class="country-modal__list" id="countryList"></div>
+  </div>
+</div>
+
+<script>
+  /* ==== country picker data ==== */
+  const countries = [
+    { code: 'BR', name: 'Brasil', dial: '+55' },
+    { code: 'US', name: 'Estados Unidos', dial: '+1' },
+    { code: 'GB', name: 'Reino Unido', dial: '+44' },
+    { code: 'CA', name: 'Canadá', dial: '+1' },
+    { code: 'AU', name: 'Austrália', dial: '+61' },
+    { code: 'DE', name: 'Alemanha', dial: '+49' },
+    { code: 'FR', name: 'França', dial: '+33' },
+    { code: 'ES', name: 'Espanha', dial: '+34' },
+    { code: 'IT', name: 'Itália', dial: '+39' },
+    { code: 'PT', name: 'Portugal', dial: '+351' },
+    { code: 'MX', name: 'México', dial: '+52' },
+    { code: 'CO', name: 'Colômbia', dial: '+57' },
+    { code: 'AR', name: 'Argentina', dial: '+54' },
+    { code: 'CL', name: 'Chile', dial: '+56' },
+    { code: 'PE', name: 'Peru', dial: '+51' },
+    { code: 'NL', name: 'Holanda', dial: '+31' },
+    { code: 'SE', name: 'Suécia', dial: '+46' },
+    { code: 'NO', name: 'Noruega', dial: '+47' },
+    { code: 'CH', name: 'Suíça', dial: '+41' },
+    { code: 'JP', name: 'Japão', dial: '+81' }
+  ];
+  let activeCountry = countries[0];
+
+  /* ==== dom references ==== */
+  const leadForm = document.getElementById('leadForm');
+  const whatsappInput = document.getElementById('whatsapp');
+  const toast = document.getElementById('toast');
+  const toastText = toast.querySelector('.toast-text');
+  const formFields = Array.from(leadForm.querySelectorAll('input'));
+  const countrySelector = document.getElementById('countrySelector');
+  const selectorFlag = document.getElementById('selectorFlag');
+  const selectorDial = document.getElementById('selectorDial');
+  const countryModal = document.getElementById('countryModal');
+  const countryList = document.getElementById('countryList');
+  const countrySearch = document.getElementById('countrySearch');
+  const countryClose = document.querySelector('.country-modal__close');
+  const successMsg = document.getElementById('successMsg');
+  const successBack = document.getElementById('successBack');
+  let toastTimeout;
+  let successTimeout;
+
+  /* ==== toast helper ==== */
+  function showToast(count) {
+    toastText.textContent = count === 1 ? 'Preencha este campo' : 'Preencha estes campos';
+    toast.classList.add('visible');
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => toast.classList.remove('visible'), 3200);
+  }
+
+  /* ==== selector helpers ==== */
+  function updateSelector(country) {
+    activeCountry = country;
+    selectorFlag.src = `https://flagcdn.com/w40/${country.code.toLowerCase()}.png`;
+    selectorFlag.alt = country.name;
+    selectorDial.textContent = country.dial;
+    whatsappInput.dataset.country = country.code;
+    whatsappInput.placeholder = country.code === 'BR' ? '(00) 90000-0000' : `${country.dial} XXXXX`;
+  }
+
+  function renderCountryList(filter = '') {
+    countryList.innerHTML = '';
+    const normalized = filter.trim().toLowerCase();
+    countries.filter(country => {
+      if (!normalized) return true;
+      return country.name.toLowerCase().includes(normalized) || country.dial.includes(normalized);
+    }).forEach(country => {
+      const item = document.createElement('button');
+      item.type = 'button';
+      item.className = 'country-modal__item';
+      item.innerHTML = `
+        <img src="https://flagcdn.com/w40/${country.code.toLowerCase()}.png" alt="${country.name}" />
+        <span class="country-name">${country.name}</span>
+        <span class="country-dial">${country.dial}</span>
+      `;
+      item.addEventListener('click', () => {
+        updateSelector(country);
+        closeModal();
+      });
+      countryList.appendChild(item);
+    });
+  }
+
+  updateSelector(activeCountry);
+
+  function openModal() {
+    countryModal.classList.add('active');
+    countrySearch.value = '';
+    renderCountryList();
+    countrySearch.focus();
+  }
+
+  function closeModal() {
+    countryModal.classList.remove('active');
+  }
+
+  countrySelector.addEventListener('click', openModal);
+  countryClose.addEventListener('click', closeModal);
+  countryModal.addEventListener('click', event => {
+    if (event.target === countryModal) {
+      closeModal();
+    }
+  });
+  countrySearch.addEventListener('input', () => renderCountryList(countrySearch.value));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeModal();
+  });
+
+  /* ==== phone formatting ==== */
+  function formatBrazilNumber(value) {
+    const digits = value.replace(/\D/g, '').slice(0, 11);
+    if (!digits) return '';
+    if (digits.length <= 2) {
+      return `(${digits}`;
+    }
+    if (digits.length <= 6) {
+      return `(${digits.slice(0,2)}) ${digits.slice(2)}`;
+    }
+    return `(${digits.slice(0,2)}) ${digits.slice(2,7)}-${digits.slice(7)}`;
+  }
+
+  whatsappInput.addEventListener('input', function(e) {
+    const countryCode = activeCountry.code;
+    let formatted = e.target.value.replace(/\D/g, '');
+    if (countryCode === 'BR') {
+      formatted = formatBrazilNumber(formatted);
+    } else {
+      formatted = formatted.slice(0, 15);
+    }
+    e.target.value = formatted;
+    if (e.target.classList.contains('invalid')) {
+      e.target.classList.remove('invalid');
+    }
+  });
+
+  formFields.forEach(field => {
+    field.addEventListener('input', () => field.classList.remove('invalid'));
+  });
+
+  /* ==== geolocation ==== */
+  function detectCountry() {
+    fetch('https://ipapi.co/json/')
+      .then(response => response.ok ? response.json() : Promise.reject())
+      .then(data => {
+        const found = countries.find(country => country.code === data.country_code);
+        if (found) {
+          updateSelector(found);
+        }
+      })
+      .catch(() => {
+        // fallback permanece Brasil
+      });
+  }
+
+  detectCountry();
+
+  /* ==== validation ==== */
+  function validatePhone(value) {
+    const countryCode = activeCountry.code;
+    const digits = value.replace(/\D/g, '');
+    if (countryCode === 'BR') {
+      const brazilPattern = /^[1-9]{2}9\d{8}$/;
+      return digits.length === 11 && brazilPattern.test(digits);
+    }
+    return digits.length >= 6 && digits.length <= 15;
+  }
+
+  leadForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const invalidFields = [];
+    formFields.forEach(field => {
+      if (!field.value.trim()) {
+        field.classList.add('invalid');
+        invalidFields.push(field);
+      }
+    });
+
+    if (!invalidFields.length && !validatePhone(whatsappInput.value.trim())) {
+      invalidFields.push(whatsappInput);
+      whatsappInput.classList.add('invalid');
+    }
+
+    if (invalidFields.length) {
+      showToast(invalidFields.length);
+      return;
+    }
+
+    leadForm.style.display = 'none';
+    successMsg.style.display = 'flex';
+    successMsg.style.animation = 'fadeUp .5s ease both';
+    history.pushState(null, '', '/conteudo/3-passos-dobrar-vendas-whatsapp/obrigado/');
+    // Plerdy conversion event — wpp_ebook_conversion
+    if (window.__plerdyQueue) {
+      window.__plerdyQueue.push({
+        type: 'event',
+        data: { id: '38086456701', name: 'wpp_ebook_conversion' }
+      });
+    }
+    clearTimeout(successTimeout);
+    successTimeout = setTimeout(resetAfterSuccess, 20000);
+  });
+
+  successBack.addEventListener('click', () => {
+    clearTimeout(successTimeout);
+    history.pushState(null, '', '/conteudo/3-passos-dobrar-vendas-whatsapp/');
+    resetAfterSuccess();
+  });
+
+  function resetAfterSuccess() {
+    successMsg.style.display = 'none';
+    leadForm.style.display = '';
+    leadForm.reset();
+    formFields.forEach(field => field.classList.remove('invalid'));
+    updateSelector(countries[0]);
+  }
+  </script>
+  <!-- BEGIN PLERDY CODE -->
+  <script type="text/javascript" defer data-plerdy_code='1'>
+      var _protocol="https:"==document.location.protocol?"https://":"http://";
+      _site_hash_code = "5b634b526bc087e7ce409bc3dcb1cb8b",_suid=41250, plerdyScript=document.createElement("script");
+      plerdyScript.setAttribute("defer",""),plerdyScript.dataset.plerdymainscript="plerdymainscript",
+      plerdyScript.src="https://d.plerdy.com/public/js/click/main.js?v="+Math.random();
+      var plerdymainscript=document.querySelector("[data-plerdymainscript='plerdymainscript']");
+      plerdymainscript&&plerdymainscript.parentNode.removeChild(plerdymainscript);
+      try{document.head.appendChild(plerdyScript)}catch(t){console.log(t,"unable add script tag")}
+  </script>
+  <!-- END PLERDY CODE -->
+</body>
+</html>
